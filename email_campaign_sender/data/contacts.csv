@@ -1,0 +1,6 @@
+first_name,last_name,email,company,trade,city,portal_name,total_bids_count,campaign_id
+Michael,Rodriguez,michael.rodriguez@builderpro.com,BuilderPro Construction,General Contractor,Los Angeles,BuildPortal,47,construction_bids_nov_2025
+Sarah,Chen,sarah.chen@premiumhomes.com,Premium Homes Inc,Residential Developer,San Francisco,ProBuild Network,32,construction_bids_nov_2025
+James,Thompson,james.thompson@eliteplumbing.com,Elite Plumbing Services,Plumbing,Seattle,TradeMatch,15,construction_bids_nov_2025
+Emily,Martinez,emily.martinez@greenelectrical.com,Green Electrical Solutions,Electrical,Denver,BuildPortal,28,construction_bids_nov_2025
+David,Wilson,david.wilson@skylineroofing.com,Skyline Roofing & Construction,Roofing,Austin,ProBuild Network,53,construction_bids_nov_2025
