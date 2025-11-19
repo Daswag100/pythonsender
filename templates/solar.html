@@ -1,0 +1,162 @@
+<!-- SUBJECT: Solar Installation Opportunities in {{city}} -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solar Installation Opportunities in {{city}}</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      background-color: #f4f4f4;
+      line-height: 1.6;
+    }
+    .email-container {
+      max-width: 600px;
+      margin: 20px auto;
+      background-color: #ffffff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+    .header {
+      background: linear-gradient(135deg, #ca8a04 0%, #eab308 100%);
+      color: #ffffff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .header h1 {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 600;
+    }
+    .content {
+      padding: 40px 30px;
+      color: #333333;
+    }
+    .greeting {
+      font-size: 18px;
+      font-weight: 500;
+      margin-bottom: 20px;
+      color: #ca8a04;
+    }
+    .message {
+      font-size: 16px;
+      margin-bottom: 20px;
+      color: #555555;
+    }
+    .highlight {
+      background-color: #fefce8;
+      border-left: 4px solid #eab308;
+      padding: 15px;
+      margin: 25px 0;
+      border-radius: 4px;
+    }
+    .cta-button {
+      display: inline-block;
+      background-color: #eab308;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 14px 32px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 16px;
+      margin: 20px 0;
+      transition: background-color 0.3s ease;
+    }
+    .cta-button:hover {
+      background-color: #ca8a04;
+    }
+    .footer {
+      background-color: #f9fafb;
+      padding: 30px;
+      text-align: center;
+      border-top: 1px solid #e5e7eb;
+    }
+    .footer p {
+      margin: 5px 0;
+      font-size: 14px;
+      color: #6b7280;
+    }
+    .footer a {
+      color: #eab308;
+      text-decoration: none;
+    }
+    .company-info {
+      margin-top: 15px;
+      font-size: 13px;
+      color: #9ca3af;
+    }
+    @media only screen and (max-width: 600px) {
+      .content {
+        padding: 30px 20px;
+      }
+      .header h1 {
+        font-size: 24px;
+      }
+      .cta-button {
+        display: block;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="email-container">
+    <div class="header">
+      <h1>☀️ Solar Installation Opportunities</h1>
+    </div>
+
+    <div class="content">
+      <div class="greeting">
+        {{#if firstName}}
+          Hi {{firstName}},
+        {{else}}
+          Hello,
+        {{/if}}
+      </div>
+
+      <p class="message">
+        We're contacting <strong>{{company}}</strong>{{#if city}} in {{city}}{{/if}} about lucrative solar installation opportunities that could significantly grow your business.
+      </p>
+
+      <div class="highlight">
+        <strong>What We Offer:</strong>
+        <ul style="margin: 10px 0; padding-left: 20px;">
+          <li>Residential solar panel installation projects</li>
+          <li>Commercial and industrial solar solutions</li>
+          <li>Government-backed incentive programs</li>
+          <li>Ongoing maintenance and monitoring contracts</li>
+        </ul>
+      </div>
+
+      <p class="message">
+        With the growing demand for renewable energy, now is the perfect time to expand your solar installation business. We connect qualified installers with high-value projects.
+      </p>
+
+      <center>
+        <a href="mailto:{{unsubscribeUrl}}" class="cta-button">Get Started</a>
+      </center>
+
+      <p class="message" style="margin-top: 30px;">
+        Ready to power up your business? Let's discuss how these solar opportunities can help you grow and succeed in the renewable energy sector.
+      </p>
+
+      <p class="message">
+        Best regards,<br>
+        <strong>Solar Installation Opportunities Team</strong>
+      </p>
+    </div>
+
+    <div class="footer">
+      <p>This email was sent to <a href="mailto:{{email}}">{{email}}</a></p>
+      <p><a href="{{unsubscribeUrl}}">Unsubscribe</a> from future emails</p>
+      <div class="company-info">
+        <p>© {{currentDate}} Solar Installation Opportunities. All rights reserved.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

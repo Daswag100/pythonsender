@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment variables
+.env
+
+# Logs
+logs/*.csv
+logs/*.log
+
+# Data files (user's contacts)
+data/*.csv
+!data/contacts.csv
+
+# Checkpoints
+*.checkpoint
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+temp/

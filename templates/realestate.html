@@ -1,0 +1,162 @@
+<!-- SUBJECT: {{firstName}}, Exclusive Real Estate Investment Opportunities in {{city}} -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{firstName}}, Exclusive Real Estate Investment Opportunities in {{city}}</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      background-color: #f4f4f4;
+      line-height: 1.6;
+    }
+    .email-container {
+      max-width: 600px;
+      margin: 20px auto;
+      background-color: #ffffff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+    .header {
+      background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+      color: #ffffff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .header h1 {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 600;
+    }
+    .content {
+      padding: 40px 30px;
+      color: #333333;
+    }
+    .greeting {
+      font-size: 18px;
+      font-weight: 500;
+      margin-bottom: 20px;
+      color: #1e3a8a;
+    }
+    .message {
+      font-size: 16px;
+      margin-bottom: 20px;
+      color: #555555;
+    }
+    .highlight {
+      background-color: #eff6ff;
+      border-left: 4px solid #3b82f6;
+      padding: 15px;
+      margin: 25px 0;
+      border-radius: 4px;
+    }
+    .cta-button {
+      display: inline-block;
+      background-color: #3b82f6;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 14px 32px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 16px;
+      margin: 20px 0;
+      transition: background-color 0.3s ease;
+    }
+    .cta-button:hover {
+      background-color: #2563eb;
+    }
+    .footer {
+      background-color: #f9fafb;
+      padding: 30px;
+      text-align: center;
+      border-top: 1px solid #e5e7eb;
+    }
+    .footer p {
+      margin: 5px 0;
+      font-size: 14px;
+      color: #6b7280;
+    }
+    .footer a {
+      color: #3b82f6;
+      text-decoration: none;
+    }
+    .company-info {
+      margin-top: 15px;
+      font-size: 13px;
+      color: #9ca3af;
+    }
+    @media only screen and (max-width: 600px) {
+      .content {
+        padding: 30px 20px;
+      }
+      .header h1 {
+        font-size: 24px;
+      }
+      .cta-button {
+        display: block;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="email-container">
+    <div class="header">
+      <h1>🏢 Exclusive Real Estate Opportunities</h1>
+    </div>
+
+    <div class="content">
+      <div class="greeting">
+        {{#if firstName}}
+          Hi {{firstName}},
+        {{else}}
+          Hello,
+        {{/if}}
+      </div>
+
+      <p class="message">
+        We noticed that <strong>{{company}}</strong>{{#if city}} operates in {{city}}{{/if}}. We have exclusive real estate investment opportunities that we believe would be of interest to you.
+      </p>
+
+      <div class="highlight">
+        <strong>Why This Opportunity?</strong>
+        <ul style="margin: 10px 0; padding-left: 20px;">
+          <li>Prime commercial and residential properties</li>
+          <li>Competitive pricing and flexible terms</li>
+          <li>High ROI potential in growing markets</li>
+          <li>Full support throughout the investment process</li>
+        </ul>
+      </div>
+
+      <p class="message">
+        Our portfolio includes carefully selected properties that align with the needs of businesses like yours. We'd love to share more details and discuss how these opportunities can benefit {{company}}.
+      </p>
+
+      <center>
+        <a href="mailto:{{unsubscribeUrl}}" class="cta-button">View Opportunities</a>
+      </center>
+
+      <p class="message" style="margin-top: 30px;">
+        Feel free to reach out if you have any questions or would like to schedule a consultation. We're here to help you make informed investment decisions.
+      </p>
+
+      <p class="message">
+        Best regards,<br>
+        <strong>Real Estate Opportunities Team</strong>
+      </p>
+    </div>
+
+    <div class="footer">
+      <p>This email was sent to <a href="mailto:{{email}}">{{email}}</a></p>
+      <p><a href="{{unsubscribeUrl}}">Unsubscribe</a> from future emails</p>
+      <div class="company-info">
+        <p>© {{currentDate}} Real Estate Opportunities. All rights reserved.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
